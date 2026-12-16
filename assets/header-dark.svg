@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
   <title id="t">Daniel Metzler</title>
-  <desc id="d">Backend and DevOps engineer from Switzerland. A small pipeline drawing runs build, test, deploy.</desc>
+  <desc id="d">Full-stack and DevOps engineer from Switzerland. A small pipeline drawing runs build, test, deploy.</desc>
   <style>
     .cursor { animation: blink 1.1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
@@ -26,7 +26,7 @@
   </g>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="70" y="180" font-size="68" font-weight="700" fill="#e6edf3" letter-spacing="-1">Daniel Metzler</text>
-    <text x="72" y="230" font-size="26" fill="#9da7b3">Backend &amp; DevOps engineer <tspan fill="#30363d">/</tspan> Switzerland</text>
+    <text x="72" y="230" font-size="26" fill="#9da7b3">Full-stack &amp; DevOps engineer <tspan fill="#30363d">/</tspan> Switzerland</text>
   </g>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" text-anchor="middle">
     <path d="M818 160 H1150" stroke="#30363d" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
