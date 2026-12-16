@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="362" viewBox="0 0 830 362" role="img" aria-labelledby="t d">
+  <title id="t">Toolbox</title>
+  <desc id="d">languages: PHP, Python, JavaScript, SQL, Shell, HTML, CSS; backend: Symfony, Node.js, RabbitMQ, Redis, Elasticsearch; databases: MariaDB, MySQL, PostgreSQL, MongoDB, SQLite, SQL Server; frontend: Vue, React, Sass, Less, Webpack, Chart.js; infra: Docker, Kubernetes, Rancher, Nginx, Apache, Raspberry Pi; ci/cd: GitLab CI, GitHub Actions, Jenkins, CircleCI; observability: Prometheus, Grafana; tools: Git, IntelliJ IDEA, VS Code, Postman, Swagger, Jira, Confluence, Figma</desc>
+  <style> @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <text x="0" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#9da7b3"><tspan fill="#58a6ff">●</tspan> languages</text>
+  <rect x="150.5" y="0.5" width="50" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="175.5" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">PHP</text>
+  <rect x="209.5" y="0.5" width="77" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="248.0" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Python</text>
+  <rect x="295.5" y="0.5" width="113" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="352.0" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">JavaScript</text>
+  <rect x="417.5" y="0.5" width="50" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="442.5" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">SQL</text>
+  <rect x="476.5" y="0.5" width="68" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="510.5" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Shell</text>
+  <rect x="553.5" y="0.5" width="59" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="583.0" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">HTML</text>
+  <rect x="621.5" y="0.5" width="50" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="646.5" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">CSS</text>
+  <path d="M0 36.0 H830" stroke="#30363d" stroke-opacity=".5"/>
+  <text x="0" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#9da7b3"><tspan fill="#58a6ff">●</tspan> backend</text>
+  <rect x="150.5" y="42.5" width="86" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="193.5" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Symfony</text>
+  <rect x="245.5" y="42.5" width="86" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="288.5" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Node.js</text>
+  <rect x="340.5" y="42.5" width="95" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="388.0" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">RabbitMQ</text>
+  <rect x="444.5" y="42.5" width="68" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="478.5" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Redis</text>
+  <rect x="521.5" y="42.5" width="140" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="591.5" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Elasticsearch</text>
+  <path d="M0 78.0 H830" stroke="#30363d" stroke-opacity=".5"/>
+  <text x="0" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#9da7b3"><tspan fill="#bc8cff">●</tspan> databases</text>
+  <rect x="150.5" y="84.5" width="86" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="193.5" y="104" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">MariaDB</text>
+  <rect x="245.5" y="84.5" width="68" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="279.5" y="104" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">MySQL</text>
+  <rect x="322.5" y="84.5" width="113" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="379.0" y="104" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">PostgreSQL</text>
+  <rect x="444.5" y="84.5" width="86" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="487.5" y="104" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">MongoDB</text>
+  <rect x="539.5" y="84.5" width="77" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="578.0" y="104" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">SQLite</text>
+  <rect x="625.5" y="84.5" width="113" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="682.0" y="104" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">SQL Server</text>
+  <path d="M0 120.0 H830" stroke="#30363d" stroke-opacity=".5"/>
+  <text x="0" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#9da7b3"><tspan fill="#f0883e">●</tspan> frontend</text>
+  <rect x="150.5" y="126.5" width="50" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="175.5" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Vue</text>
+  <rect x="209.5" y="126.5" width="68" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="243.5" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">React</text>
+  <rect x="286.5" y="126.5" width="59" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="316.0" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Sass</text>
+  <rect x="354.5" y="126.5" width="59" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="384.0" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Less</text>
+  <rect x="422.5" y="126.5" width="86" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="465.5" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Webpack</text>
+  <rect x="517.5" y="126.5" width="95" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="565.0" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Chart.js</text>
+  <path d="M0 162.0 H830" stroke="#30363d" stroke-opacity=".5"/>
+  <text x="0" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#9da7b3"><tspan fill="#3fb950">●</tspan> infra</text>
+  <rect x="150.5" y="168.5" width="77" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="189.0" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Docker</text>
+  <rect x="236.5" y="168.5" width="113" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="293.0" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Kubernetes</text>
+  <rect x="358.5" y="168.5" width="86" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="401.5" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Rancher</text>
+  <rect x="453.5" y="168.5" width="68" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="487.5" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Nginx</text>
+  <rect x="530.5" y="168.5" width="77" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="569.0" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Apache</text>
+  <rect x="616.5" y="168.5" width="131" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="682.0" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Raspberry Pi</text>
+  <path d="M0 204.0 H830" stroke="#30363d" stroke-opacity=".5"/>
+  <text x="0" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#9da7b3"><tspan fill="#3fb950">●</tspan> ci/cd</text>
+  <rect x="150.5" y="210.5" width="104" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="202.5" y="230" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">GitLab CI</text>
+  <rect x="263.5" y="210.5" width="149" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="338.0" y="230" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">GitHub Actions</text>
+  <rect x="421.5" y="210.5" width="86" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="464.5" y="230" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Jenkins</text>
+  <rect x="516.5" y="210.5" width="95" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="564.0" y="230" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">CircleCI</text>
+  <path d="M0 246.0 H830" stroke="#30363d" stroke-opacity=".5"/>
+  <text x="0" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#9da7b3"><tspan fill="#3fb950">●</tspan> observability</text>
+  <rect x="150.5" y="252.5" width="113" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="207.0" y="272" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Prometheus</text>
+  <rect x="272.5" y="252.5" width="86" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="315.5" y="272" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Grafana</text>
+  <path d="M0 288.0 H830" stroke="#30363d" stroke-opacity=".5"/>
+  <text x="0" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#9da7b3"><tspan fill="#9da7b3">●</tspan> tools</text>
+  <rect x="150.5" y="294.5" width="50" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="175.5" y="314" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Git</text>
+  <rect x="209.5" y="294.5" width="140" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="279.5" y="314" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">IntelliJ IDEA</text>
+  <rect x="358.5" y="294.5" width="86" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="401.5" y="314" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">VS Code</text>
+  <rect x="453.5" y="294.5" width="86" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="496.5" y="314" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Postman</text>
+  <rect x="548.5" y="294.5" width="86" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="591.5" y="314" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Swagger</text>
+  <rect x="643.5" y="294.5" width="59" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="673.0" y="314" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Jira</text>
+  <rect x="711.5" y="294.5" width="113" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="768.0" y="314" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Confluence</text>
+  <rect x="150.5" y="332.5" width="68" height="29" rx="15.0" fill="#1f2630" stroke="#30363d"/>
+  <text x="184.5" y="352" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">Figma</text>
+</svg>
